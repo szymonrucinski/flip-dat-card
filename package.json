@@ -36,5 +36,8 @@
     "webpack": "^5.89.0",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^5.2.2"
+  },
+  "overrides": {
+    "websocket-driver": ">=0.8.3"
   }
 }
